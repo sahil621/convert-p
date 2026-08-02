@@ -1,0 +1,7 @@
+CONSULTING AGREEMENT
+
+This agreement is entered into between Acme Corp and Jordan Lee,
+effective August 1, 2026. Jordan agrees to provide software
+consulting services. Both parties agree to the terms below...
+
+Signed: _______________

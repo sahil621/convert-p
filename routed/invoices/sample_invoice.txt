@@ -1,0 +1,14 @@
+INVOICE #4471
+
+Bill To: Acme Corp
+From: Northwind Supplies
+
+Item                Qty   Unit Price   Total
+Widgets             100   $2.50        $250.00
+Shipping                                $15.00
+
+Total Due: $265.00
+Payment Terms: Net 30
+Due Date: 2026-08-30
+
+Please remit payment to the account listed on our website.

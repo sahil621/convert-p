@@ -1,0 +1,13 @@
+Jordan Lee
+Software Engineer
+
+EXPERIENCE
+Backend Engineer, Northwind Supplies (2022-Present)
+- Built internal tooling for inventory management
+- Migrated legacy PHP services to Python/FastAPI
+
+EDUCATION
+B.S. Computer Science, State University, 2021
+
+SKILLS
+Python, SQL, Docker, AWS
