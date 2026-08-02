@@ -1,0 +1,20 @@
+categories:
+  - name: invoice
+    description: Bills, invoices, or payment requests from a vendor
+    destination: invoices
+  - name: contract
+    description: Legal agreements, contracts, or terms of service
+    destination: contracts
+  - name: resume
+    description: A CV or job application resume
+    destination: resumes
+  - name: report
+    description: Internal reports, memos, or analysis documents
+    destination: reports
+  - name: other
+    description: Anything that doesn't clearly fit another category
+    destination: other
+
+# Optional: POST classification + routing results here after each document is routed.
+# Set to null to disable.
+webhook_url: null
